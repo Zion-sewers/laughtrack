@@ -3,11 +3,11 @@
   "description": "Event-driven meme GIFs for your coding workflow: tests fail → Thanos, all green → LeBron. Renders inline via the watch daemon or as desktop notifications.",
   "version": "1.3.1",
   "author": {
-    "name": "Shoval Benjer",
-    "url": "https://github.com/ShovalBenjer"
+    "name": "Zion-sewers",
+    "url": "https://github.com/Zion-sewers"
   },
-  "homepage": "https://github.com/ShovalBenjer/claude-memes-skills",
-  "repository": "https://github.com/ShovalBenjer/claude-memes-skills",
+  "homepage": "https://github.com/Zion-sewers/claude-memes-skills",
+  "repository": "https://github.com/Zion-sewers/claude-memes-skills",
   "license": "MIT",
   "keywords": ["memes", "giphy", "hooks", "fun", "feedback"]
 }

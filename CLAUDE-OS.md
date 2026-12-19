@@ -2,8 +2,8 @@
 
 Status: ACTIVE (living document, the spine)
 Date: 2026-07-31
-Owner: Shoval Benjer. Maintainer: the claude-memes session.
-Repo: github.com/ShovalBenjer/claude-memes-skills — canonical home.
+Owner: Zion-sewers. Maintainer: the claude-memes session.
+Repo: github.com/Zion-sewers/claude-memes-skills — canonical home.
 
 This file MERGES and SUPERSEDES every prior setup plan for this repo.
 Predecessors remain as history/reference only; none is authoritative.
@@ -69,7 +69,7 @@ Three extension targets beyond Claude Code:
 ### L5 — Quality Fabric
 - **a2a ⇄ GitHub PR review sync**: two independent reviews (Claude /code-review
   + Codex via a2a-call) → agreement gate → `gh pr review` comment with
-  `_provenance` + audit.jsonl traceback; disagree → digest for Shoval.
+  `_provenance` + audit.jsonl traceback; disagree → digest for the maintainer.
 - Eval gates (promptfoo/deepeval) non-blocking until trusted; deterministic checks
   ALWAYS before LLM judges.
 - Skills estate: every skill owned by a persona or archived; unwired = defect.
